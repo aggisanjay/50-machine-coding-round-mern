@@ -4,7 +4,7 @@
   "main": "srever.js",
   "type": "module",
   "scripts": {
-    "dev":"node server.js"
+    "dev": "node init && node server.js"
   },
   "keywords": [],
   "author": "",
