@@ -2,9 +2,9 @@
   "name": "server",
   "version": "1.0.0",
   "main": "index.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node init && node server.js"
   },
   "keywords": [],
   "author": "",
